@@ -1,1 +1,2 @@
 hello cvs
+i want to move all the cvs history to git
